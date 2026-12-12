@@ -1,0 +1,29 @@
+{
+  "title": "US Healthcare HIPAA FTC Guard",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "text": {
+      "title": "Text to check",
+      "description": "Do NOT paste real patient information.",
+      "type": "string",
+      "editor": "textarea",
+      "prefill": "Thanks! Get 20% off for a 5-star review."
+    },
+    "context": {
+      "title": "Context",
+      "description": "Context",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "review_reply",
+        "marketing",
+        "review_solicitation"
+      ],
+      "default": "review_reply"
+    }
+  },
+  "required": [
+    "text"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "verdict": "block",
+  "context": "review_reply",
+  "findings": [
+    {
+      "id": "relationship_confirmation",
+      "severity": "high",
+      "rule": "45 CFR 164.502(a)",
+      "why": "Confirms the reviewer was a patient.",
+      "evidence": "your appointment",
+      "span": [
+        43,
+        59
+      ],
+      "reference": "https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/new-vision/index.html"
+    },
+    {
+      "id": "clinical_detail",
+      "severity": "high",
+      "rule": "45 CFR 164.502(a)",
+      "why": "Links a health service or condition to an identifiable person.",
+      "evidence": "your Botox",
+      "span": [
+        6,
+        16
+      ],
+      "reference": "https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/new-vision/index.html"
+    },
+    {
+      "id": "billing_detail",
+      "severity": "high",
+      "rule": "45 CFR 164.502(a)",
+      "why": "Discloses billing or insurance information.",
+      "evidence": "your insurance",
+      "span": [
+        64,
+        78
+      ],
+      "reference": "https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/new-vision/index.html"
+    }
+  ],
+  "coverage": "English pattern rules. Paraphrased or implied disclosures can pass; human review required.",
+  "applicability": "HIPAA binds covered entities and business associates; state privacy laws may also apply.",
+  "disclaimer": "Screening aid only. Not legal, medical or regulatory advice. 'no_match' means nothing matched in the sources marked 'checked'; it is not a clearance.",
+  "provider": "ClearLabel Labs / InventorINTP",
+  "suggested_reply": "Thank you for the feedback. Privacy laws limit what we can discuss here. Please contact our office directly so we can address your concerns."
+}
